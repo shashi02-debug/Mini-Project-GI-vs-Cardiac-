@@ -1,0 +1,9 @@
+age,chest_pain,breath,sweating,nausea,reflux,bloating,smoking,alcohol,diabetes,hypertension,target
+45,1,1,1,0,0,0,1,0,1,1,cardiac
+50,1,1,1,0,0,0,1,1,1,1,cardiac
+38,0,0,0,1,1,1,0,1,0,0,gi
+29,0,0,0,1,1,1,0,0,0,0,gi
+60,1,1,1,0,0,0,1,1,1,1,cardiac
+35,0,0,1,1,1,1,0,1,0,0,gi
+55,1,1,1,0,0,0,1,0,1,1,cardiac
+25,0,0,0,1,1,1,0,0,0,0,gi
