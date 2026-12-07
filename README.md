@@ -1,7 +1,7 @@
 # Mini-Project GI-vs-Cardiac
 Gastrointestinal (GI) vs Cardiac Symptom Differentiation Using Machine Learning
 
-A Clinical Decision Support System that uses Machine Learning to help distinguish between Gastrointestinal (GI) and Cardiac causes of overlapping symptoms such as chest pain, nausea, and shortness of breath. The system takes in patient symptoms, lifestyle habits, and risk factors, then returns a risk breakdown with confidence scores to assist in early triage.
+A Clinical Decision Support System that uses Machine Learning to help distinguish between Gastrointestinal (GI) and Cardiac causes of overlapping symptoms such as chest pain, nausea, and shortness of breath. The system takes in patient symptoms, lifestyle habits, and risk factors, then returns a risk breakdown with confidence scores to assists in early triage.
 
 ⚠️ Disclaimer: This project is for academic/educational purposes only. It is not a certified medical diagnostic tool and should not be used as a substitute for professional medical advice.
 
